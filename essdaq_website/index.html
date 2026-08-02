@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESSDAQ IT Consulting</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <div class="logo">ESSDAQ</div>
+          <span>Managed IT services</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="button nav-action" href="#contact">Contact us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Top Managed Provider & IT Services</p>
+            <h1>Strategic technology advice to help plan your future growth.</h1>
+            <p>
+              We support teams with managed IT, cybersecurity, and cloud solutions
+              so your business can scale safely and efficiently.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#contact">Get Started</a>
+              <a class="button secondary" href="#services">Learn More</a>
+            </div>
+            <div class="trusted-by">
+              <span>Trusted by</span>
+              <div class="logo-list">
+                <span>SiteMark</span>
+                <span>Nextmove</span>
+                <span>Network</span>
+                <span>Proline</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="visual-card">
+              <div class="visual-title">Connected IT services</div>
+              <div class="visual-network"></div>
+              <div class="visual-badges">
+                <span>Network</span>
+                <span>Support</span>
+                <span>Security</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services-section">
+        <div class="container section-header">
+          <div>
+            <span>Our Services</span>
+            <h2>Find out more about our IT support</h2>
+          </div>
+        </div>
+        <div class="container service-grid">
+          <article class="service-card">
+            <h3>Strategy</h3>
+            <p>Strategic technology advice to help plan your future growth.</p>
+          </article>
+          <article class="service-card">
+            <h3>Planning</h3>
+            <p>Technology planning and roadmaps for secure business expansion.</p>
+          </article>
+          <article class="service-card">
+            <h3>Security</h3>
+            <p>Cybersecurity services to protect critical data and systems.</p>
+          </article>
+          <article class="service-card">
+            <h3>Support</h3>
+            <p>24/7 IT support and managed services for ongoing operations.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="products" class="section about-section">
+        <div class="container about-grid">
+          <div>
+            <span>Products</span>
+            <h2>An entire managed IT team at your side</h2>
+            <p>
+              Our clients rely on us for onboarding, technology management, and
+              business-driven IT strategy across industries.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <h3>Premium Onboarding</h3>
+              <p>Fast ramp-up with dedicated support from experts.</p>
+            </div>
+            <div class="highlight-item">
+              <h3>Latest Technology</h3>
+              <p>Access to modern tools and cloud platforms for resilient operations.</p>
+            </div>
+            <div class="highlight-item">
+              <h3>Network Monitoring</h3>
+              <p>Proactive monitoring to prevent outages and secure your infrastructure.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div>
+            <span>Contact</span>
+            <h2>Let's discuss your next IT initiative</h2>
+            <p>
+              Send a message to schedule a consultation or ask about our services.
+            </p>
+          </div>
+          <form id="contactForm" class="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Briefly describe your challenge" required></textarea>
+
+            <button class="button secondary" type="submit">Send Message</button>
+            <p id="formMessage" class="form-message"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 ESSDAQ IT Consulting. All rights reserved.</p>
+        <p>info@essdaq.com</p>
+      </div>
+    </footer>
+
+    <!-- AI Agent Assistant Widget -->
+    <div id="assistWidget" class="assist-widget">
+      <div id="agentChat" class="agent-chat hidden">
+        <div class="chat-messages" id="chatMessages">
+          <div class="agent-message">
+            <div class="agent-avatar">🤖</div>
+            <div class="message-bubble">
+              <p>Hi! I'm ESSDAQ's IT Assistant. How can I help you today?</p>
+            </div>
+          </div>
+        </div>
+        <div class="chat-options" id="chatOptions">
+          <button class="chat-option" data-action="strategy">
+            <span class="option-icon">📋</span> Strategy
+          </button>
+          <button class="chat-option" data-action="security">
+            <span class="option-icon">🔒</span> Security
+          </button>
+          <button class="chat-option" data-action="support">
+            <span class="option-icon">🔧</span> Support
+          </button>
+          <button class="chat-option" data-action="contact">
+            <span class="option-icon">📧</span> Contact
+          </button>
+        </div>
+        <div class="chat-input-area">
+          <input type="text" id="userInput" class="chat-input" placeholder="Type your question..." autocomplete="off" />
+          <button id="sendBtn" class="send-btn" aria-label="Send message">
+            <span>📤</span>
+          </button>
+        </div>
+      </div>
+      <button id="assistBtn" class="assist-btn" title="Chat with our AI Assistant">
+        <span class="bot-icon">🤖</span>
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
